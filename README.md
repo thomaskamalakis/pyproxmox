@@ -23,9 +23,9 @@ Create an API token unchecking 'Privilege Separation' textbox and copy/paste it 
 ### Using pyproxmox
 To use the `pyproxmox` you need to create the default values in `defaults.txt`
 ```
-cp defaults.txt.example defaults.txt
+cp defaults.template defaults.txt
 ```
-You can edit the `defaults.txt` in order to reflect your Proxmox enviroment. In the file make sure to replace the `secret` parameter value with the API key you created earlier and update the proxmox API endpoint in the `url` parameter. You can test your connectivity in a Python shell using something like:
+You can edit the `defaults.txt` in order to reflect your Proxmox enviroment. In the file make sure to set `tokenid` to the ID of the API token you created earlier, replace the `secret` parameter value with its secret and update the proxmox API endpoint in the `url` parameter. You can test your connectivity in a Python shell using something like:
 ```
 >>> import proxmoxapi as papi
 >>> a = papi.api()

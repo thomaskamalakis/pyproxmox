@@ -1,0 +1,21 @@
+# Configuration template for pyproxmox.
+# Copy this file to defaults.txt and fill in your own values:
+#   cp defaults.template defaults.txt
+# defaults.txt is listed in .gitignore. Never put a real secret in this template.
+# Keep comments on their own lines: text after a value becomes part of the value.
+
+[defaults]
+# Full API token ID, in the form user@realm!tokenname
+tokenid = root@pam!pyproxmox
+
+# Token secret, shown only once when the token is created
+secret = xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+
+# API endpoint. The trailing slash is required.
+url = https://proxmox.example.com:8006/api2/json/
+
+# Maximum time to wait for a Proxmox task, in seconds (integer)
+timeout = 600
+
+# How often to poll the task status while waiting, in seconds (integer)
+check_interval = 5
